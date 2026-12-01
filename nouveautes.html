@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/sgpr-favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/sgpr-favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/sgpr-icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/sgpr-apple-touch-icon.png">
+<meta name="theme-color" content="#14161b">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nouveautés – Roues de chariots élévateurs | SGPR</title>
+<meta name="description" content="Nouveau chez SGPR : roues pour chariots élévateurs. Découvrez les photos et vidéos et contactez-nous pour les modèles et disponibilités.">
+<link rel="canonical" href="https://sgprtn.com/nouveautes">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta property="og:site_name" content="SGPR">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_TN">
+<meta property="og:title" content="Nouveautés – Roues de chariots élévateurs | SGPR">
+<meta property="og:description" content="Nouveau chez SGPR : roues pour chariots élévateurs. Découvrez les photos et vidéos et contactez-nous pour les modèles et disponibilités.">
+<meta property="og:url" content="https://sgprtn.com/nouveautes">
+<meta property="og:image" content="https://sgprtn.com/assets/img/camion-scania-magasin.jpg">
+<style>
+:root{--navy:#14161b;--grey:#787269;--red:#f5b900;--light:#f5f5f7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;flex-direction:column;font-family:"Ubuntu","Segoe UI",Arial,sans-serif;background:#fff;color:#222}
+a{text-decoration:none;color:inherit}
+.topbar{background:var(--grey);min-height:40px;display:flex;align-items:center;justify-content:space-between;padding-left:18%;font-size:14px;color:#fff}
+.topbar .infos{display:flex;gap:30px;flex-wrap:wrap}
+.topbar .devis{background:var(--navy);height:40px;padding:0 22px;display:flex;align-items:center;font-weight:700;margin-right:9%}
+.nav{height:76px;background:#fff;display:flex;align-items:center;padding-left:30%;position:relative;border-bottom:1px solid #eee}
+.nav a:not(.logo){padding:0 25px;font-weight:700;font-size:14px;color:var(--navy);text-transform:uppercase;height:76px;display:flex;align-items:center}
+
+.social-links{margin-left:auto;padding:0 30px 0 12px;display:flex;align-items:center;gap:7px;flex:0 0 auto}
+.social-link{width:34px;height:34px;padding:0!important;border:1.5px solid var(--navy);border-radius:6px;display:grid!important;place-items:center;color:var(--navy)!important;background:#fff;transition:background .2s ease,color .2s ease,transform .2s ease,border-color .2s ease}
+.social-link svg{width:17px;height:17px;display:block;fill:currentColor;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.social-link:hover,.social-link:focus-visible{background:var(--navy);color:#fff!important;border-color:var(--navy);transform:translateY(-2px)}
+
+/* Onglet actif : bloc bleu plein comme la référence */
+.nav a.active{
+  color:#fff!important;
+  background:var(--navy);
+  border:0;
+  border-radius:0;
+  padding:0 25px!important;
+  height:76px;
+  display:flex;
+  align-items:center;
+}
+.nav a.active:hover,.nav a.active:focus-visible{
+  color:#fff!important;
+  background:var(--navy);
+}
+
+.logo{position:absolute;left:0;top:0;width:28%;height:118px;background:#fff;display:flex;align-items:center;justify-content:center;z-index:2;clip-path:polygon(0 0,100% 0,100% 45%,88% 100%,0 100%)}
+.logo img{width:min(92%,360px);height:auto}
+
+.nv-page{padding:48px 5% 85px;min-height:620px}
+.nv-title{text-align:center;margin:0 auto 34px}
+.nv-title h1{color:#14161b;font-size:48px;font-weight:800;margin-bottom:18px}
+.nv-title .line{width:118px;height:5px;background:#555;margin:auto}
+.nv-product{max-width:1300px;margin:0 auto}
+.nv-head{max-width:820px;margin:0 auto 34px;text-align:center}
+.nv-head h2{color:var(--navy);font-size:28px;font-weight:800;margin-bottom:12px}
+.nv-head p{color:#555;font-size:16px;line-height:1.7}
+.nv-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;list-style:none}
+.nv-card{background:#fff;border:1px solid #e6e8ed;transition:border-color .3s cubic-bezier(.4,0,.2,1),box-shadow .3s cubic-bezier(.4,0,.2,1)}
+.nv-card:hover{border-color:#cfd2dc;box-shadow:0 10px 26px rgba(20,22,27,.08)}
+.nv-card video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#0e0f13;cursor:pointer}
+.nv-card video[controls]{cursor:auto}
+
+/* Galerie photos du nouveau produit */
+.nv-gallery{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px;margin:0 0 40px}
+.nv-photo{position:relative;margin:0;overflow:hidden;background:#eef0f4;border:1px solid #e6e8ed}
+.nv-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform .7s cubic-bezier(.22,.61,.36,1)}
+.nv-photo-main{grid-row:span 2}
+.nv-photo-main img{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+.nv-photo:hover img{transform:scale(1.04)}
+.nv-gallery .nv-photo:nth-child(2){transition-delay:.08s,.08s,0s,0s}.nv-gallery .nv-photo:nth-child(3){transition-delay:.16s,.16s,0s,0s}.nv-gallery .nv-photo:nth-child(4){transition-delay:.24s,.24s,0s,0s}.nv-gallery .nv-photo:nth-child(5){transition-delay:.32s,.32s,0s,0s}
+@media(max-width:900px){
+  .nv-gallery{grid-template-columns:1fr 1fr;gap:12px}
+  .nv-photo-main{grid-column:1/-1;grid-row:auto}
+  .nv-photo-main{background:#e6e6e7}
+  .nv-photo-main img{position:static;aspect-ratio:4/3;object-fit:contain}
+}
+@media(max-width:480px){.nv-gallery{gap:8px;margin-bottom:28px}}
+.bottom-contact{max-width:1300px;margin:40px auto 0;padding:20px 23px;background:#fff;border:1px solid #e6e8ed;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.bottom-contact h2{font-size:17px;color:var(--navy);margin-bottom:4px}
+.bottom-contact p{font-size:13px;color:#6f7380;max-width:680px}
+.contact-cta{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:12px 15px;background:var(--navy);color:#fff;font-size:11px;font-weight:900;text-transform:uppercase;transition:background-color .22s cubic-bezier(.4,0,.2,1)}
+.contact-cta:hover,.contact-cta:focus-visible{background:var(--red)}
+@media(max-width:1100px){.nv-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1000px){
+  .topbar{padding:8px 16px;gap:10px;align-items:flex-start}.topbar .infos{gap:8px;font-size:11px}.topbar .devis{margin-right:0;white-space:nowrap}
+  .nav{padding-left:0;height:auto;min-height:64px;overflow-x:auto}
+  .logo{position:relative;width:280px;min-width:280px;height:80px;clip-path:none}.logo img{width:250px}
+  .nav a:not(.logo){padding:0 18px;white-space:nowrap;height:64px}
+  .nav a.active{height:64px;padding:0 18px!important}
+}
+@media(max-width:700px){.nv-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.bottom-contact{flex-direction:column;align-items:flex-start;padding:18px}}
+@media(max-width:600px){.nv-page{padding:38px 4% 60px}.nv-title h1{font-size:36px}.nv-head h2{font-size:22px}.nv-head p{font-size:15px}}
+@media(max-width:480px){.nv-grid{grid-template-columns:1fr;max-width:340px;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){.nv-reveal{opacity:1;transform:none}}
+
+/* Keep footer from previous design */
+footer{margin-top:auto;position:relative;background:#0e0f13;min-height:110px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+footer:before{content:"";position:absolute;left:0;top:0;width:38%;height:70px;background:var(--light);clip-path:polygon(0 0,100% 0,84% 100%,0 100%)}
+footer div{position:relative;z-index:1;color:#fff;font-size:20px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.d1{animation-delay:.12s}.d2{animation-delay:.24s}
+.logo img{animation:fadeUp .7s ease both}
+
+@media(max-width:600px){
+  .social-link{width:30px;height:30px}.social-link svg{width:15px;height:15px}
+}
+</style>
+<style id="sgpr-unified-chrome">
+/* SGPR — en-tête et pied de page communs à toutes les pages */
+html{scroll-behavior:smooth}
+body{min-height:100vh;display:flex;flex-direction:column}
+body .sgpr-shared-topbar{background:#787269!important;color:#fff!important;width:100%!important;min-height:40px!important;height:40px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;padding:0 7.4% 0 18%!important;font-family:"Ubuntu","Segoe UI",Arial,sans-serif!important;font-size:14px!important;line-height:1.3!important;position:relative!important;z-index:20!important}
+body .sgpr-shared-topbar .infos{display:flex!important;align-items:center!important;gap:30px!important;flex-wrap:wrap!important;font-size:14px!important;line-height:1.3!important;color:#fff!important}
+body .sgpr-shared-topbar .infos span{display:inline-block!important;white-space:nowrap!important}
+body .sgpr-shared-topbar .devis{background:#14161b!important;color:#fff!important;height:40px!important;min-height:40px!important;padding:0 22px!important;margin:0!important;border:0!important;border-radius:0!important;display:flex!important;align-items:center!important;justify-content:center!important;font-weight:700!important;font-size:14px!important;line-height:1!important;white-space:nowrap!important;box-shadow:none!important;transform:none!important;transition:background .2s ease!important}
+body .sgpr-shared-topbar .devis:hover{background:#2b2f38!important;color:#fff!important}
+body header.sgpr-shared-nav{width:100%!important;height:76px!important;min-height:76px!important;max-height:76px!important;background:#fff!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:0!important;padding:0 0 0 30%!important;position:relative!important;top:auto!important;left:auto!important;right:auto!important;border:0!important;border-bottom:1px solid #eee!important;box-sizing:border-box!important;overflow:visible!important;z-index:15!important;flex:0 0 76px!important}
+body header.sgpr-shared-nav .logo{position:absolute!important;left:0!important;top:0!important;bottom:auto!important;width:28%!important;min-width:0!important;max-width:none!important;height:118px!important;min-height:118px!important;max-height:118px!important;background:#fff!important;display:flex!important;align-items:center!important;justify-content:center!important;z-index:3!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;clip-path:polygon(0 0,100% 0,100% 45%,88% 100%,0 100%)!important;flex:none!important}
+body header.sgpr-shared-nav .logo img{display:block!important;width:min(92%,360px)!important;max-width:none!important;min-width:0!important;height:auto!important;max-height:none!important;object-fit:contain!important;margin:0!important;padding:0!important;animation:fadeIn .7s ease both}
+body header.sgpr-shared-nav>a:not(.logo){height:76px!important;min-height:76px!important;max-height:76px!important;padding:0 25px!important;margin:0!important;display:flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;box-sizing:border-box!important;border:0!important;border-radius:0!important;background:transparent!important;color:#14161b!important;font-family:"Ubuntu","Segoe UI",Arial,sans-serif!important;font-size:14px!important;font-weight:700!important;line-height:1!important;letter-spacing:0!important;text-decoration:none!important;text-transform:uppercase!important;white-space:nowrap!important;transition:background .2s ease,color .2s ease!important}
+body header.sgpr-shared-nav>a:not(.logo):hover,body header.sgpr-shared-nav>a:not(.logo):focus-visible{background:#f1f2f6!important;color:#14161b!important;box-shadow:inset 0 -3px 0 #f5b900!important;outline-offset:-3px}
+body header.sgpr-shared-nav>a:not(.logo).active,body header.sgpr-shared-nav>a:not(.logo)[aria-current="page"]{background:#14161b!important;color:#fff!important}
+body header.sgpr-shared-nav>a:not(.logo).active:hover,body header.sgpr-shared-nav>a:not(.logo)[aria-current="page"]:hover{background:#14161b!important;color:#fff!important}
+body footer.sgpr-shared-footer{position:relative!important;isolation:isolate!important;flex:0 0 auto!important;width:100%!important;min-height:110px!important;height:auto!important;margin-top:auto!important;padding:22px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;overflow:hidden!important;background:#0e0f13!important;color:#fff!important;border:0!important;font-family:"Ubuntu","Segoe UI",Arial,sans-serif!important}
+body footer.sgpr-shared-footer:before{content:""!important;position:absolute!important;left:0!important;top:0!important;width:38%!important;height:70px!important;background:#f5f5f7!important;clip-path:polygon(0 0,100% 0,84% 100%,0 100%)!important;pointer-events:none!important;z-index:-1!important}
+body footer.sgpr-shared-footer div{position:relative!important;z-index:1!important;color:#fff!important;font-size:20px!important;line-height:1.5!important;font-weight:400!important}
+@media(max-width:1000px){
+ body .sgpr-shared-topbar{height:auto!important;min-height:40px!important;padding:8px 16px!important;gap:10px!important;align-items:flex-start!important;font-size:11px!important;flex-wrap:wrap!important}
+ body .sgpr-shared-topbar .infos{gap:8px 16px!important;font-size:11px!important}
+ body .sgpr-shared-topbar .infos span{white-space:normal!important}
+ body .sgpr-shared-topbar .devis{margin-left:auto!important;height:40px!important;min-height:40px!important;font-size:11px!important}
+ body header.sgpr-shared-nav{padding:0!important;height:auto!important;min-height:64px!important;max-height:none!important;flex:0 0 auto!important;overflow-x:auto!important;overflow-y:hidden!important;justify-content:flex-start!important}
+ body header.sgpr-shared-nav .logo{position:relative!important;left:auto!important;top:auto!important;bottom:auto!important;width:280px!important;min-width:280px!important;height:80px!important;min-height:80px!important;max-height:80px!important;clip-path:none!important;flex:0 0 280px!important}
+ body header.sgpr-shared-nav .logo img{width:250px!important;max-width:250px!important}
+ body header.sgpr-shared-nav>a:not(.logo){height:64px!important;min-height:64px!important;max-height:64px!important;padding:0 18px!important;font-size:13px!important}
+}
+@media(max-width:600px){
+ body .sgpr-shared-topbar{flex-direction:column!important;align-items:flex-start!important;gap:7px!important;padding:9px 16px!important}
+ body .sgpr-shared-topbar .infos{gap:7px 12px!important}
+ body .sgpr-shared-topbar .devis{align-self:flex-end!important;margin-left:0!important}
+ body header.sgpr-shared-nav .logo{width:150px!important;min-width:150px!important;height:64px!important;min-height:64px!important;max-height:64px!important;flex:0 0 150px!important}
+ body header.sgpr-shared-nav .logo img{width:140px!important;max-width:140px!important}
+ body header.sgpr-shared-nav>a:not(.logo){padding:0 10px!important;font-size:10px!important}
+ body footer.sgpr-shared-footer{min-height:85px!important;padding:20px 15px!important}
+ body footer.sgpr-shared-footer:before{width:28%!important;height:35px!important}
+ body footer.sgpr-shared-footer div{font-size:15px!important}
+}
+</style>
+<script>(function(h){try{if(!h.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var n=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0],t=n&&n.type,r=document.referrer,o=location.origin,i=0;try{i=+sessionStorage.getItem('sgpr:nav');sessionStorage.removeItem('sgpr:nav')}catch(e){}h.classList.add('sgpr-preload');if((i&&Date.now()-i<10000)||(t!=='reload'&&o&&o!=='null'&&r.indexOf(o+'/')===0))h.classList.add('sgpr-internal')}catch(e){}})(document.documentElement)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/fluidite.css?v=18">
+<link rel="stylesheet" href="assets/motion.css?v=4">
+<link rel="stylesheet" href="assets/footer.css?v=2">
+<link rel="stylesheet" href="assets/mobile.css">
+<script src="assets/motion.js?v=7" defer blocking="render"></script>
+<script src="assets/fluidite.js?v=5" defer></script>
+</head>
+<body>
+<div class="topbar sgpr-shared-topbar">
+  <div class="infos">
+    <span>✉ sahbigharbi.gpr@gmail.com</span>
+    <span>✆ 55 000 748</span>
+    <span>⚲ 104 Av. de la République – Soliman</span>
+  </div>
+  <a href="devis.html" class="devis">DEMANDER UN DEVIS</a>
+</div>
+<header class="nav sgpr-shared-nav" aria-label="Navigation principale">
+  <a href="index.html" class="logo"><img src="assets/img/sgpr-logo.png" alt="SGPR" fetchpriority="high"></a>
+  <a href="index.html">Accueil</a>
+  <a href="marques.html">Marques</a>
+  <a href="nouveautes.html" class="active" aria-current="page">Nouveautés</a>
+  <a href="contact.html">Contact</a>
+</header>
+
+<main class="nw">
+  <section class="nw-hero" aria-labelledby="nw-title">
+    <div class="nw-viewer">
+      <figure class="nw-hero-img"><img src="assets/nouveautes/roue-chariot-1.webp" width="1254" height="1254" alt="Roue pleine pour chariot élévateur" decoding="async" fetchpriority="high"></figure>
+      <div class="nw-thumbs">
+        <button type="button" class="nw-thumb is-active" data-src="assets/nouveautes/roue-chariot-1.webp" data-alt="Roue pleine pour chariot élévateur" aria-label="Afficher la photo 1" aria-current="true"><img src="assets/nouveautes/roue-chariot-1.webp" alt="" loading="lazy" decoding="async"></button>
+        <button type="button" class="nw-thumb" data-src="assets/nouveautes/roue-chariot-2.webp" data-alt="Roue pleine montée sur un chariot élévateur" aria-label="Afficher la photo 2"><img src="assets/nouveautes/roue-chariot-2.webp" alt="" loading="lazy" decoding="async"></button>
+        <button type="button" class="nw-thumb" data-src="assets/nouveautes/roue-chariot-3.webp" data-alt="Roue de chariot élévateur avec jante jaune" aria-label="Afficher la photo 3"><img src="assets/nouveautes/roue-chariot-3.webp" alt="" loading="lazy" decoding="async"></button>
+        <button type="button" class="nw-thumb" data-src="assets/nouveautes/roue-chariot-4.webp" data-alt="Roue pleine à l’avant d’un chariot élévateur" aria-label="Afficher la photo 4"><img src="assets/nouveautes/roue-chariot-4.webp" alt="" loading="lazy" decoding="async"></button>
+        <button type="button" class="nw-thumb" data-src="assets/nouveautes/roue-chariot-5.webp" data-alt="Roue pleine pour chariot élévateur dans un entrepôt" aria-label="Afficher la photo 5"><img src="assets/nouveautes/roue-chariot-5.webp" alt="" loading="lazy" decoding="async"></button>
+      </div>
+    </div>
+    <div class="nw-hero-copy">
+      <span class="nw-badge">Nouveau produit</span>
+      <h1 id="nw-title">Roues pour chariots élévateurs</h1>
+      <p>Des roues solides pour chariots élévateurs et engins de manutention, disponibles dès maintenant dans notre magasin de Soliman.</p>
+      <ul class="nw-points">
+        <li>Roues pleines, conçues pour un usage intensif</li>
+        <li>Pour chariots élévateurs et engins de manutention</li>
+        <li>Plusieurs tailles disponibles sur demande</li>
+      </ul>
+      <div class="nw-actions">
+        <a class="nw-btn nw-btn-wa" href="https://wa.me/21655000748?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20roues%20de%20chariots%20%C3%A9l%C3%A9vateurs." target="_blank" rel="noopener">Demander sur WhatsApp</a>
+        <a class="nw-btn" href="devis.html">Demander un devis</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="nw-block" aria-labelledby="nw-specs">
+    <h2 id="nw-specs">Caractéristiques</h2>
+    <dl class="nw-specs">
+      <div><dt>Type</dt><dd>Roues pleines pour chariots élévateurs</dd></div>
+      <div><dt>Utilisation</dt><dd>Chariots élévateurs et engins de manutention</dd></div>
+      <div><dt>Dimensions</dt><dd>Plusieurs tailles disponibles, nous consulter</dd></div>
+      <div><dt>Compatibilité</dt><dd>Envoyez-nous le modèle de votre chariot ou la taille inscrite sur la roue</dd></div>
+    </dl>
+  </section>
+
+  <section class="nw-block" aria-labelledby="nw-videos">
+    <h2 id="nw-videos">En vidéo</h2>
+    <ul class="nw-videos">
+      <li><video data-sgpr-video muted loop autoplay playsinline preload="metadata" width="576" height="1024" aria-label="Roues de chariots élévateurs – vidéo 1 sur 5"><source src="assets/WhatsApp Video 2026-11-22 at 17.41.00.mp4" type="video/mp4"></video></li>
+      <li><video data-sgpr-video muted loop autoplay playsinline preload="metadata" width="576" height="1024" aria-label="Roues de chariots élévateurs – vidéo 2 sur 5"><source src="assets/WhatsApp Video 2026-11-22 at 17.41.03.mp4" type="video/mp4"></video></li>
+      <li><video data-sgpr-video muted loop autoplay playsinline preload="metadata" width="576" height="1024" aria-label="Roues de chariots élévateurs – vidéo 3 sur 5"><source src="assets/WhatsApp Video 2026-11-22 at 17.41.15.mp4" type="video/mp4"></video></li>
+      <li><video data-sgpr-video muted loop autoplay playsinline preload="metadata" width="576" height="1024" aria-label="Roues de chariots élévateurs – vidéo 4 sur 5"><source src="assets/WhatsApp Video 2026-11-22 at 17.41.18.mp4" type="video/mp4"></video></li>
+      <li><video data-sgpr-video muted loop autoplay playsinline preload="metadata" width="464" height="832" aria-label="Roues de chariots élévateurs – vidéo 5 sur 5"><source src="assets/WhatsApp Video 2026-11-22 at 17.41.27.mp4" type="video/mp4"></video></li>
+    </ul>
+    <p class="nw-hint">Cliquez sur une vidéo pour afficher les commandes (son, plein écran).</p>
+  </section>
+
+  <section class="nw-box">
+    <div>
+      <h2>Intéressé par nos roues de chariots élévateurs ?</h2>
+      <p>Envoyez-nous le modèle de votre chariot : nous vous répondons avec les tailles et la disponibilité.</p>
+    </div>
+    <div class="nw-actions">
+      <a class="nw-btn nw-btn-wa" href="https://wa.me/21655000748?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20roues%20de%20chariots%20%C3%A9l%C3%A9vateurs." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="nw-btn" href="tel:+21655000748">Appeler</a>
+    </div>
+  </section>
+</main>
+
+<style>
+.nw{width:min(1100px,calc(100% - 48px));margin:0 auto;padding:64px 0 96px;color:#2f3440}
+.nw-hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:80px}
+.nw-hero-img{position:relative;margin:0;border-radius:18px;overflow:hidden;background:#eef0f4;border:1px solid #e6e8ed}
+.nw-hero-img img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.nw-hero-img img.nw-next{position:absolute;inset:0;height:100%;opacity:0;transform:scale(1.04);transition:opacity .6s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+.nw-hero-img img.nw-next.is-in{opacity:1;transform:none}
+.nw-thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:12px}
+.nw-thumb{padding:0;border:1px solid #e6e8ed;border-radius:10px;overflow:hidden;background:#eef0f4;cursor:pointer;opacity:.6;transition:opacity .3s ease,border-color .3s ease}
+.nw-thumb img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.nw-thumb:hover{opacity:.9}
+.nw-thumb.is-active{opacity:1;border-color:#14161b}
+.nw-thumb:focus-visible{outline:2px solid #14161b;outline-offset:2px}
+.nw-badge{display:block;color:#7a808c;font-size:12px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:14px}
+.nw-hero-copy h1{font-size:clamp(32px,4vw,50px)!important;line-height:1.08;letter-spacing:-.02em;color:#14161b!important;margin:0 0 16px!important}
+.nw-hero-copy p{color:#6b7280;font-size:17px;line-height:1.7;margin:0 0 22px}
+.nw-points{list-style:none;margin:0 0 30px;padding:0;border-top:1px solid #e6e8ed}
+.nw-points li{padding:12px 0;border-bottom:1px solid #e6e8ed;color:#2f3440;font-size:15px;line-height:1.5}
+.nw-actions{display:flex;gap:12px;flex-wrap:wrap}
+.nw-btn{display:inline-flex;align-items:center;height:50px;padding:0 24px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;background:#14161b;color:#fff!important;transition:background-color .25s ease,transform .25s ease}
+.nw-btn:hover{background:#2b2f38;transform:translateY(-2px)}
+.nw-btn-wa{background:#25d366}
+.nw-btn-wa:hover{background:#1ebe5b}
+.nw-block{margin-bottom:72px}
+.nw-block h2{font-size:22px;color:#14161b;margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid #e6e8ed}
+.nw-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.nw-gallery figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid #e6e8ed;background:#eef0f4}
+.nw-gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.nw-gallery figure:hover img{transform:scale(1.06)}
+.nw-specs{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #e6e8ed;border-radius:14px;overflow:hidden;background:#fff}
+.nw-specs div{padding:18px 22px;border-bottom:1px solid #eef0f3}
+.nw-specs div:nth-child(odd){border-right:1px solid #eef0f3}
+.nw-specs div:nth-last-child(-n+2){border-bottom:0}
+.nw-specs dt{font-size:13px;font-weight:600;color:#7a808c;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.nw-specs dd{margin:0;font-size:15px;color:#2f3440;line-height:1.5}
+.nw-videos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.nw-videos li{border-radius:12px;overflow:hidden;background:#0e0f13;border:1px solid #e6e8ed}
+.nw-videos video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;filter:brightness(1.18) contrast(1.05);cursor:pointer}
+.nw-videos video[controls]{cursor:auto}
+.nw-hint{margin:12px 0 0;font-size:13px;color:#7a808c}
+.nw-box{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:32px 36px;border:1px solid #e6e8ed;border-radius:16px;background:#fff}
+.nw-box h2{font-size:22px;color:#14161b;margin:0 0 6px}
+.nw-box p{color:#6b7280;margin:0;max-width:560px}
+@media(max-width:900px){.nw-hero{grid-template-columns:1fr;gap:32px}.nw-gallery{grid-template-columns:repeat(2,1fr)}.nw-specs{grid-template-columns:1fr}.nw-specs div:nth-child(odd){border-right:0}.nw-specs div:nth-last-child(2){border-bottom:1px solid #eef0f3}
+  .nw-videos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.nw-videos li{flex:0 0 44%;scroll-snap-align:start}}
+@media(max-width:520px){.nw{width:calc(100% - 32px);padding:40px 0 70px}.nw-videos li{flex-basis:62%}.nw-box{padding:24px}.nw-actions,.nw-btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.nw-gallery img,.nw-btn{transition:none}}
+</style>
+
+
+<script>
+(function(){
+  var fig=document.querySelector('.nw-hero-img'); if(!fig) return;
+  var thumbs=[].slice.call(document.querySelectorAll('.nw-thumb'));
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var latest=null;
+  /* Ne garde que la photo la plus récente : les clics rapides ne vident jamais le cadre */
+  function settle(img){
+    if(img!==latest) return;
+    [].slice.call(fig.querySelectorAll('img')).forEach(function(i){if(i!==img) i.remove();});
+    img.className='';
+  }
+  thumbs.forEach(function(t){
+    t.addEventListener('click',function(){
+      if(t.classList.contains('is-active')) return;
+      thumbs.forEach(function(x){x.classList.remove('is-active');x.removeAttribute('aria-current');});
+      t.classList.add('is-active'); t.setAttribute('aria-current','true');
+      var next=new Image(); next.className='nw-next'; next.alt=t.dataset.alt; next.src=t.dataset.src;
+      latest=next;
+      var show=function(){
+        if(next!==latest) return;
+        fig.appendChild(next);
+        if(reduce){settle(next);return;}
+        requestAnimationFrame(function(){requestAnimationFrame(function(){next.classList.add('is-in');});});
+        setTimeout(function(){settle(next);},900);
+      };
+      (next.decode?next.decode():Promise.resolve()).then(show,show);
+    });
+  });
+})();
+</script>
+
+<footer class="sgpr-footer" aria-label="Pied de page">
+  <div class="sgpr-footer-inner">
+    <div>
+      <h3>SGPR</h3>
+      <p><strong>Société Générale de Pièces de Rechange.</strong> Pièces de rechange pour camions, poids lourds et chariots élévateurs. Notre équipe vous accompagne à Soliman pour trouver la pièce adaptée à votre véhicule.</p>
+    </div>
+    <nav aria-label="Liens du pied de page">
+      <h3>Navigation</h3>
+      <ul class="sgpr-footer-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="marques.html">Marques</a></li>
+        <li><a href="nouveautes.html">Nouveautés</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="devis.html">Demander un devis</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3>Contact</h3>
+      <ul class="sgpr-footer-contact">
+        <li><span aria-hidden="true">✉</span><a href="mailto:sahbigharbi.gpr@gmail.com">sahbigharbi.gpr@gmail.com</a></li>
+        <li><span aria-hidden="true">✆</span><a href="tel:+21655000748">55 000 748</a></li>
+        <li><span aria-hidden="true">⚲</span><span>104 Av. de la République, 8020 Soliman</span></li>
+      </ul>
+    </div>
+    <div class="sgpr-footer-cta">
+      <h3>Besoin d’une pièce ?</h3>
+      <p>Envoyez-nous la référence ou le modèle de votre véhicule, nous étudions votre demande.</p>
+      <a class="sgpr-footer-btn" href="devis.html">Demander un devis</a>
+    </div>
+  </div>
+  <div class="sgpr-footer-bottom">
+    <div class="sgpr-footer-bottom-inner">
+      <span>Copyright © 2026 | SGPR. Tous droits réservés.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

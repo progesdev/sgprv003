@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/sgpr-favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/sgpr-favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/sgpr-icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/sgpr-apple-touch-icon.png">
+<meta name="theme-color" content="#14161b">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nos marques – SGPR | Scania, Renault Trucks, Iveco, Clark, Linde</title>
+<meta name="description" content="Les marques de camions et de chariots élévateurs pour lesquelles SGPR fournit des pièces de rechange : Scania, Renault Trucks, Iveco, Isuzu, BP, Clark, Linde, TCM.">
+<link rel="canonical" href="https://sgprtn.com/marques">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta property="og:site_name" content="SGPR">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_TN">
+<meta property="og:title" content="Nos marques – SGPR | Scania, Renault Trucks, Iveco, Clark, Linde">
+<meta property="og:description" content="Les marques de camions et de chariots élévateurs pour lesquelles SGPR fournit des pièces de rechange : Scania, Renault Trucks, Iveco, Isuzu, BP, Clark, Linde, TCM.">
+<meta property="og:url" content="https://sgprtn.com/marques">
+<meta property="og:image" content="https://sgprtn.com/assets/img/camion-scania-magasin.jpg">
+<style>
+:root{--navy:#14161b;--grey:#787269;--red:#f5b900;--light:#f5f5f7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;flex-direction:column;font-family:"Ubuntu","Segoe UI",Arial,sans-serif;background:#fff;color:#222}
+a{text-decoration:none;color:inherit}
+.topbar{background:var(--grey);min-height:40px;display:flex;align-items:center;justify-content:space-between;padding-left:18%;font-size:14px;color:#fff}
+.topbar .infos{display:flex;gap:30px;flex-wrap:wrap}
+.topbar .devis{background:var(--navy);height:40px;padding:0 22px;display:flex;align-items:center;font-weight:700;margin-right:9%}
+.nav{height:76px;background:#fff;display:flex;align-items:center;padding-left:30%;position:relative;border-bottom:1px solid #eee}
+.nav a:not(.logo){padding:0 25px;font-weight:700;font-size:14px;color:var(--navy);text-transform:uppercase;height:76px;display:flex;align-items:center}
+
+.social-links{margin-left:auto;padding:0 30px 0 12px;display:flex;align-items:center;gap:7px;flex:0 0 auto}
+.social-link{width:34px;height:34px;padding:0!important;border:1.5px solid var(--navy);border-radius:6px;display:grid!important;place-items:center;color:var(--navy)!important;background:#fff;transition:background .2s ease,color .2s ease,transform .2s ease,border-color .2s ease}
+.social-link svg{width:17px;height:17px;display:block;fill:currentColor;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.social-link:hover,.social-link:focus-visible{background:var(--navy);color:#fff!important;border-color:var(--navy);transform:translateY(-2px)}
+
+/* Onglet actif : bloc bleu plein comme la référence */
+.nav a.active{
+  color:#fff!important;
+  background:var(--navy);
+  border:0;
+  border-radius:0;
+  padding:0 25px!important;
+  height:76px;
+  display:flex;
+  align-items:center;
+}
+.nav a.active:hover,.nav a.active:focus-visible{
+  color:#fff!important;
+  background:var(--navy);
+}
+
+.logo{position:absolute;left:0;top:0;width:28%;height:118px;background:#fff;display:flex;align-items:center;justify-content:center;z-index:2;clip-path:polygon(0 0,100% 0,100% 45%,88% 100%,0 100%)}
+.logo img{width:min(92%,360px);height:auto}
+
+/* Style demandé : titre centré + carrousel horizontal */
+.marques-page{padding:48px 5% 85px;min-height:620px}
+.marques-title{text-align:center;margin:0 auto 34px}
+.marques-title h1{color:#14161b;font-size:48px;font-weight:800;margin-bottom:18px}
+.marques-title .line{width:118px;height:5px;background:#555;margin:auto}
+.carousel-wrap{max-width:1500px;margin:auto;position:relative}
+.carousel-window{overflow:hidden;padding:18px 50px}
+.carousel-track{display:flex;gap:38px;transition:transform .45s ease}
+.brand-item{flex:0 0 calc((100% - 152px)/5);height:125px;display:flex;align-items:center;justify-content:center;background:transparent}
+.brand-item img{max-width:100%;max-height:105px;width:auto;height:auto;object-fit:contain;filter:none;transition:transform .25s ease}
+.brand-item:hover img{transform:scale(1.07)}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--navy);font-size:52px;line-height:1;cursor:pointer;z-index:3;padding:4px 10px}
+.arrow:hover{color:var(--red)}
+.arrow.left{left:0}.arrow.right{right:0}
+
+/* Keep footer from previous design */
+footer{margin-top:auto;position:relative;background:#0e0f13;min-height:110px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+footer:before{content:"";position:absolute;left:0;top:0;width:38%;height:70px;background:var(--light);clip-path:polygon(0 0,100% 0,84% 100%,0 100%)}
+footer div{position:relative;z-index:1;color:#fff;font-size:20px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.d1{animation-delay:.12s}.d2{animation-delay:.24s}
+.logo img{animation:fadeUp .7s ease both}
+
+@media(max-width:1000px){
+  .social-links{padding-right:16px;gap:6px}.social-link{width:32px;height:32px}
+  .topbar{padding:8px 16px;gap:10px;align-items:flex-start}.topbar .infos{gap:8px;font-size:11px}.topbar .devis{margin-right:0;white-space:nowrap}
+  .nav{padding-left:0;height:auto;min-height:64px;overflow-x:auto}
+  .logo{position:relative;width:280px;min-width:280px;height:80px;clip-path:none}.logo img{width:250px}
+  .nav a:not(.logo){padding:0 18px;white-space:nowrap;height:64px}
+  .nav a.active{height:64px;padding:0 18px!important}
+  .brand-item{flex-basis:calc((100% - 38px)/2)}
+}
+@media(max-width:600px){
+  .marques-page{padding:38px 3% 60px}.marques-title h1{font-size:36px}.carousel-window{padding:12px 34px}.carousel-track{gap:16px}.brand-item{flex-basis:100%;height:115px}.arrow{font-size:42px}
+}
+@media(max-width:600px){
+  .social-link{width:30px;height:30px}.social-link svg{width:15px;height:15px}
+}
+</style>
+<style id="sgpr-unified-chrome">
+/* SGPR — en-tête et pied de page communs à toutes les pages */
+html{scroll-behavior:smooth}
+body{min-height:100vh;display:flex;flex-direction:column}
+body .sgpr-shared-topbar{background:#787269!important;color:#fff!important;width:100%!important;min-height:40px!important;height:40px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;padding:0 7.4% 0 18%!important;font-family:"Ubuntu","Segoe UI",Arial,sans-serif!important;font-size:14px!important;line-height:1.3!important;position:relative!important;z-index:20!important}
+body .sgpr-shared-topbar .infos{display:flex!important;align-items:center!important;gap:30px!important;flex-wrap:wrap!important;font-size:14px!important;line-height:1.3!important;color:#fff!important}
+body .sgpr-shared-topbar .infos span{display:inline-block!important;white-space:nowrap!important}
+body .sgpr-shared-topbar .devis{background:#14161b!important;color:#fff!important;height:40px!important;min-height:40px!important;padding:0 22px!important;margin:0!important;border:0!important;border-radius:0!important;display:flex!important;align-items:center!important;justify-content:center!important;font-weight:700!important;font-size:14px!important;line-height:1!important;white-space:nowrap!important;box-shadow:none!important;transform:none!important;transition:background .2s ease!important}
+body .sgpr-shared-topbar .devis:hover{background:#2b2f38!important;color:#fff!important}
+body header.sgpr-shared-nav{width:100%!important;height:76px!important;min-height:76px!important;max-height:76px!important;background:#fff!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:0!important;padding:0 0 0 30%!important;position:relative!important;top:auto!important;left:auto!important;right:auto!important;border:0!important;border-bottom:1px solid #eee!important;box-sizing:border-box!important;overflow:visible!important;z-index:15!important;flex:0 0 76px!important}
+body header.sgpr-shared-nav .logo{position:absolute!important;left:0!important;top:0!important;bottom:auto!important;width:28%!important;min-width:0!important;max-width:none!important;height:118px!important;min-height:118px!important;max-height:118px!important;background:#fff!important;display:flex!important;align-items:center!important;justify-content:center!important;z-index:3!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;clip-path:polygon(0 0,100% 0,100% 45%,88% 100%,0 100%)!important;flex:none!important}
+body header.sgpr-shared-nav .logo img{display:block!important;width:min(92%,360px)!important;max-width:none!important;min-width:0!important;height:auto!important;max-height:none!important;object-fit:contain!important;margin:0!important;padding:0!important;animation:fadeIn .7s ease both}
+body header.sgpr-shared-nav>a:not(.logo){height:76px!important;min-height:76px!important;max-height:76px!important;padding:0 25px!important;margin:0!important;display:flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;box-sizing:border-box!important;border:0!important;border-radius:0!important;background:transparent!important;color:#14161b!important;font-family:"Ubuntu","Segoe UI",Arial,sans-serif!important;font-size:14px!important;font-weight:700!important;line-height:1!important;letter-spacing:0!important;text-decoration:none!important;text-transform:uppercase!important;white-space:nowrap!important;transition:background .2s ease,color .2s ease!important}
+body header.sgpr-shared-nav>a:not(.logo):hover,body header.sgpr-shared-nav>a:not(.logo):focus-visible{background:#f1f2f6!important;color:#14161b!important;box-shadow:inset 0 -3px 0 #f5b900!important;outline-offset:-3px}
+body header.sgpr-shared-nav>a:not(.logo).active,body header.sgpr-shared-nav>a:not(.logo)[aria-current="page"]{background:#14161b!important;color:#fff!important}
+body header.sgpr-shared-nav>a:not(.logo).active:hover,body header.sgpr-shared-nav>a:not(.logo)[aria-current="page"]:hover{background:#14161b!important;color:#fff!important}
+body footer.sgpr-shared-footer{position:relative!important;isolation:isolate!important;flex:0 0 auto!important;width:100%!important;min-height:110px!important;height:auto!important;margin-top:auto!important;padding:22px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;overflow:hidden!important;background:#0e0f13!important;color:#fff!important;border:0!important;font-family:"Ubuntu","Segoe UI",Arial,sans-serif!important}
+body footer.sgpr-shared-footer:before{content:""!important;position:absolute!important;left:0!important;top:0!important;width:38%!important;height:70px!important;background:#f5f5f7!important;clip-path:polygon(0 0,100% 0,84% 100%,0 100%)!important;pointer-events:none!important;z-index:-1!important}
+body footer.sgpr-shared-footer div{position:relative!important;z-index:1!important;color:#fff!important;font-size:20px!important;line-height:1.5!important;font-weight:400!important}
+@media(max-width:1000px){
+ body .sgpr-shared-topbar{height:auto!important;min-height:40px!important;padding:8px 16px!important;gap:10px!important;align-items:flex-start!important;font-size:11px!important;flex-wrap:wrap!important}
+ body .sgpr-shared-topbar .infos{gap:8px 16px!important;font-size:11px!important}
+ body .sgpr-shared-topbar .infos span{white-space:normal!important}
+ body .sgpr-shared-topbar .devis{margin-left:auto!important;height:40px!important;min-height:40px!important;font-size:11px!important}
+ body header.sgpr-shared-nav{padding:0!important;height:auto!important;min-height:64px!important;max-height:none!important;flex:0 0 auto!important;overflow-x:auto!important;overflow-y:hidden!important;justify-content:flex-start!important}
+ body header.sgpr-shared-nav .logo{position:relative!important;left:auto!important;top:auto!important;bottom:auto!important;width:280px!important;min-width:280px!important;height:80px!important;min-height:80px!important;max-height:80px!important;clip-path:none!important;flex:0 0 280px!important}
+ body header.sgpr-shared-nav .logo img{width:250px!important;max-width:250px!important}
+ body header.sgpr-shared-nav>a:not(.logo){height:64px!important;min-height:64px!important;max-height:64px!important;padding:0 18px!important;font-size:13px!important}
+}
+@media(max-width:600px){
+ body .sgpr-shared-topbar{flex-direction:column!important;align-items:flex-start!important;gap:7px!important;padding:9px 16px!important}
+ body .sgpr-shared-topbar .infos{gap:7px 12px!important}
+ body .sgpr-shared-topbar .devis{align-self:flex-end!important;margin-left:0!important}
+ body header.sgpr-shared-nav .logo{width:150px!important;min-width:150px!important;height:64px!important;min-height:64px!important;max-height:64px!important;flex:0 0 150px!important}
+ body header.sgpr-shared-nav .logo img{width:140px!important;max-width:140px!important}
+ body header.sgpr-shared-nav>a:not(.logo){padding:0 10px!important;font-size:10px!important}
+ body footer.sgpr-shared-footer{min-height:85px!important;padding:20px 15px!important}
+ body footer.sgpr-shared-footer:before{width:28%!important;height:35px!important}
+ body footer.sgpr-shared-footer div{font-size:15px!important}
+}
+</style>
+<script>(function(h){try{if(!h.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var n=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0],t=n&&n.type,r=document.referrer,o=location.origin,i=0;try{i=+sessionStorage.getItem('sgpr:nav');sessionStorage.removeItem('sgpr:nav')}catch(e){}h.classList.add('sgpr-preload');if((i&&Date.now()-i<10000)||(t!=='reload'&&o&&o!=='null'&&r.indexOf(o+'/')===0))h.classList.add('sgpr-internal')}catch(e){}})(document.documentElement)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/fluidite.css?v=18">
+<link rel="stylesheet" href="assets/motion.css?v=4">
+<link rel="stylesheet" href="assets/footer.css?v=2">
+<link rel="stylesheet" href="assets/mobile.css">
+<script src="assets/motion.js?v=7" defer blocking="render"></script>
+<script src="assets/fluidite.js?v=5" defer></script>
+</head>
+<body>
+<div class="topbar sgpr-shared-topbar">
+  <div class="infos">
+    <span>✉ sahbigharbi.gpr@gmail.com</span>
+    <span>✆ 55 000 748</span>
+    <span>⚲ 104 Av. de la République – Soliman</span>
+  </div>
+  <a href="devis.html" class="devis">DEMANDER UN DEVIS</a>
+</div>
+<header class="nav sgpr-shared-nav" aria-label="Navigation principale">
+  <a href="index.html" class="logo"><img src="assets/img/sgpr-logo.png" alt="SGPR" fetchpriority="high"></a>
+  <a href="index.html">Accueil</a>
+  <a href="marques.html" class="active" aria-current="page">Marques</a>
+  <a href="nouveautes.html">Nouveautés</a>
+  <a href="contact.html">Contact</a>
+</header>
+
+<main class="mq">
+  <section class="mq-head">
+    <span class="mq-label">Nos marques</span>
+    <h1>Les grandes marques, une seule adresse</h1>
+    <p>Pièces de rechange pour les principales marques de poids lourds et de chariots élévateurs. Cliquez sur une marque pour nous demander une pièce directement sur WhatsApp.</p>
+  </section>
+
+  <section class="mq-group" aria-labelledby="mq-pl">
+    <div class="mq-group-head">
+      <h2 id="mq-pl">Poids lourds</h2>
+      <span>Camions et véhicules industriels</span>
+    </div>
+    <div class="mq-grid">
+      <a class="mq-card" data-brand="Scania" href="#"><img src="assets/brand-scania.png" alt="Scania" loading="lazy" decoding="async"><span class="mq-cta">Demander une pièce</span></a>
+      <a class="mq-card" data-brand="Renault Trucks" href="#"><img src="assets/brand-renault-trucks.png" alt="Renault Trucks" loading="lazy" decoding="async"><span class="mq-cta">Demander une pièce</span></a>
+      <a class="mq-card" data-brand="Iveco" href="#"><img src="assets/brand-iveco.png" alt="Iveco" loading="lazy" decoding="async"><span class="mq-cta">Demander une pièce</span></a>
+      <a class="mq-card" data-brand="Isuzu" href="#"><img src="assets/brand-isuzu.png" alt="Isuzu" loading="lazy" decoding="async"><span class="mq-cta">Demander une pièce</span></a>
+    </div>
+  </section>
+
+  <section class="mq-group" aria-labelledby="mq-ce">
+    <div class="mq-group-head">
+      <h2 id="mq-ce">Chariots élévateurs et manutention</h2>
+      <span>Engins de levage et de manutention</span>
+    </div>
+    <div class="mq-grid">
+      <a class="mq-card" data-brand="Clark" href="#"><img src="assets/brand-clark.png" alt="Clark" loading="lazy" decoding="async"><span class="mq-cta">Demander une pièce</span></a>
+      <a class="mq-card" data-brand="TCM" href="#"><img src="assets/brand-tcm.png" alt="TCM" loading="lazy" decoding="async"><span class="mq-cta">Demander une pièce</span></a>
+      <a class="mq-card" data-brand="Linde" href="#"><img src="assets/brand-linde.png" alt="Linde Material Handling" loading="lazy" decoding="async"><span class="mq-cta">Demander une pièce</span></a>
+      <a class="mq-card" data-brand="BP Sideloaders" href="#"><img src="assets/img/brand-bp.png" alt="BP Sideloaders" loading="lazy" decoding="async"><span class="mq-cta">Demander une pièce</span></a>
+    </div>
+  </section>
+
+
+  <section class="mq-box">
+    <div>
+      <h2>Votre marque n’est pas dans la liste ?</h2>
+      <p>Envoyez-nous la référence ou une photo de la pièce : nous la trouvons pour vous.</p>
+    </div>
+    <div class="mq-box-actions">
+      <a class="mq-btn mq-btn-wa" href="https://wa.me/21655000748?text=Bonjour%2C%20je%20cherche%20une%20pi%C3%A8ce%20pour%20mon%20v%C3%A9hicule." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="mq-btn" href="devis.html">Demander un devis</a>
+    </div>
+  </section>
+</main>
+
+<style>
+.mq{width:min(1100px,calc(100% - 48px));margin:0 auto;padding:72px 0 96px;color:#2f3440}
+.mq-head{text-align:center;max-width:680px;margin:0 auto 64px}
+.mq-label{display:block;font-size:12px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:#7a808c;margin-bottom:12px}
+.mq-head h1{font-size:clamp(30px,4vw,48px)!important;line-height:1.1;letter-spacing:-.02em;color:#14161b!important;margin:0 0 16px!important}
+.mq-head p{color:#6b7280;font-size:17px;line-height:1.7;margin:0}
+.mq-group{margin-bottom:56px}
+.mq-group-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-bottom:14px;margin-bottom:20px;border-bottom:1px solid #e6e8ed}
+.mq-group-head h2{font-size:22px;color:#14161b;margin:0}
+.mq-group-head span{color:#7a808c;font-size:14px}
+.mq-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.mq-card{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;height:170px;padding:24px;background:#fff;border:1px solid #e6e8ed;border-radius:14px;text-decoration:none;overflow:hidden;transition:border-color .5s cubic-bezier(.16,1,.3,1),box-shadow .5s cubic-bezier(.16,1,.3,1),transform .5s cubic-bezier(.16,1,.3,1)}
+.mq-card img{max-width:78%;max-height:76px;object-fit:contain;transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.mq-card[data-brand="Isuzu"] img,.mq-card[data-brand="TCM"] img,.mq-card[data-brand="Linde"] img{max-height:130px;max-width:90%}
+.mq-card[data-brand="Renault Trucks"] img{max-height:96px}
+.mq-cta{position:absolute;left:0;right:0;bottom:0;padding:11px;text-align:center;font-size:13px;font-weight:600;color:#fff;background:#25d366;transform:translateY(100%);transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.mq-card:hover,.mq-card:focus-visible{border-color:#d9dce2;box-shadow:0 18px 40px -20px rgba(47,52,64,.3);transform:translateY(-3px)}
+.mq-card:hover img,.mq-card:focus-visible img{transform:translateY(-12px)}
+.mq-card:hover .mq-cta,.mq-card:focus-visible .mq-cta{transform:none}
+.mq-parts{margin:72px 0 56px;text-align:center}
+.mq-parts h2{font-size:22px;color:#14161b;margin:0 0 20px}
+.mq-tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.mq-tags li{padding:9px 16px;border:1px solid #e6e8ed;border-radius:999px;background:#fff;font-size:14px;color:#2f3440}
+.mq-box{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:32px 36px;border:1px solid #e6e8ed;border-radius:16px;background:#fff}
+.mq-box h2{font-size:22px;color:#14161b;margin:0 0 6px}
+.mq-box p{color:#6b7280;margin:0}
+.mq-box-actions{display:flex;gap:12px;flex-wrap:wrap}
+.mq-btn{display:inline-flex;align-items:center;height:48px;padding:0 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;background:#14161b;color:#fff!important;transition:background-color .25s ease}
+.mq-btn:hover{background:#2b2f38}
+.mq-btn-wa{background:#25d366}
+.mq-btn-wa:hover{background:#1ebe5b}
+@media(hover:none){.mq-cta{transform:none;padding:10px 6px;font-size:13px;white-space:nowrap}.mq-card{height:170px;padding:16px 16px 56px}.mq-card img{max-height:70px}.mq-card[data-brand="Isuzu"] img,.mq-card[data-brand="TCM"] img,.mq-card[data-brand="Linde"] img{max-height:96px}.mq-card[data-brand="Linde"] img{max-height:84px}.mq-card[data-brand="Renault Trucks"] img{max-height:84px}.mq-card:hover,.mq-card:focus-visible{transform:none}.mq-card:hover img,.mq-card:focus-visible img{transform:none}}
+@media(max-width:900px){.mq-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.mq{width:calc(100% - 32px);padding:48px 0 70px}.mq-grid{gap:12px}.mq-card{padding:18px}.mq-box{padding:24px}.mq-box-actions,.mq-btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.mq-card,.mq-card img,.mq-cta{transition:none}}
+</style>
+
+<script>
+document.querySelectorAll('.mq-card').forEach(function(c){
+  var msg='Bonjour, je cherche une pièce pour '+c.dataset.brand+'.';
+  c.href='https://wa.me/21655000748?text='+encodeURIComponent(msg);
+  c.target='_blank'; c.rel='noopener';
+  c.setAttribute('aria-label','Demander une pièce '+c.dataset.brand+' sur WhatsApp');
+});
+</script>
+
+<footer class="sgpr-footer" aria-label="Pied de page">
+  <div class="sgpr-footer-inner">
+    <div>
+      <h3>SGPR</h3>
+      <p><strong>Société Générale de Pièces de Rechange.</strong> Pièces de rechange pour camions, poids lourds et chariots élévateurs. Notre équipe vous accompagne à Soliman pour trouver la pièce adaptée à votre véhicule.</p>
+    </div>
+    <nav aria-label="Liens du pied de page">
+      <h3>Navigation</h3>
+      <ul class="sgpr-footer-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="marques.html">Marques</a></li>
+        <li><a href="nouveautes.html">Nouveautés</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="devis.html">Demander un devis</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3>Contact</h3>
+      <ul class="sgpr-footer-contact">
+        <li><span aria-hidden="true">✉</span><a href="mailto:sahbigharbi.gpr@gmail.com">sahbigharbi.gpr@gmail.com</a></li>
+        <li><span aria-hidden="true">✆</span><a href="tel:+21655000748">55 000 748</a></li>
+        <li><span aria-hidden="true">⚲</span><span>104 Av. de la République, 8020 Soliman</span></li>
+      </ul>
+    </div>
+    <div class="sgpr-footer-cta">
+      <h3>Besoin d’une pièce ?</h3>
+      <p>Envoyez-nous la référence ou le modèle de votre véhicule, nous étudions votre demande.</p>
+      <a class="sgpr-footer-btn" href="devis.html">Demander un devis</a>
+    </div>
+  </div>
+  <div class="sgpr-footer-bottom">
+    <div class="sgpr-footer-bottom-inner">
+      <span>Copyright © 2026 | SGPR. Tous droits réservés.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

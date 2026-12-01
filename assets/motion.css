@@ -1,0 +1,79 @@
+/* =====================================================================
+   SGPR Motion — styles de transition (aucune règle de design)
+   ===================================================================== */
+
+/* Évite tout « flash » avant que les états de départ soient posés.
+   Sécurité : la page s'affiche d'elle-même au bout de 2 s quoi qu'il arrive. */
+html.sgpr-preload body { visibility: hidden; animation: sgpr-unlock 0s 2s forwards; }
+html.sgpr-preload.sgpr-internal body { visibility: visible; animation: none; }
+html.sgpr-preload.sgpr-internal body > :not(.sgpr-shared-topbar):not(header) {
+  visibility: hidden; animation: sgpr-unlock 0s 2s forwards;
+}
+@keyframes sgpr-unlock { to { visibility: visible; } }
+
+/* Les anciennes apparitions CSS du logo entraient en conflit avec l'ouverture */
+body header.sgpr-shared-nav .logo img,
+header .logo img { animation: none !important; }
+
+/* ------------------------------------------------------------------
+   Transitions entre pages — View Transitions API (entre documents)
+   La barre du haut et la navbar restent fixes ; seule la pastille de
+   l'onglet actif glisse vers la nouvelle page pendant que le contenu
+   s'efface puis que la nouvelle page s'ouvre en cascade.
+   ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+
+  .sgpr-shared-topbar { view-transition-name: sgpr-topbar; }
+  header.sgpr-shared-nav { view-transition-name: sgpr-nav; }
+  [data-sgpr-tab] { view-transition-name: sgpr-tab; }
+
+  ::view-transition { pointer-events: none; }
+
+  ::view-transition-old(root) {
+    animation: sgpr-page-out 340ms cubic-bezier(.5,0,.75,0) both;
+  }
+  ::view-transition-new(root) {
+    animation: sgpr-page-in 360ms cubic-bezier(.16,1,.3,1) 200ms both;
+  }
+
+  ::view-transition-group(sgpr-topbar),
+  ::view-transition-group(sgpr-nav) {
+    animation-duration: 560ms;
+    animation-timing-function: cubic-bezier(.7,0,.2,1);
+  }
+  ::view-transition-old(sgpr-topbar), ::view-transition-new(sgpr-topbar),
+  ::view-transition-old(sgpr-nav), ::view-transition-new(sgpr-nav) {
+    animation-duration: 300ms;
+  }
+
+  /* Pastille bleu marine qui glisse d'un onglet à l'autre */
+  ::view-transition-group(sgpr-tab) {
+    background: #14161b;
+    overflow: hidden;
+    animation-duration: 560ms;
+    animation-timing-function: cubic-bezier(.7,0,.2,1);
+  }
+  ::view-transition-old(sgpr-tab), ::view-transition-new(sgpr-tab) {
+    height: 100%;
+    width: auto;
+    left: 50%;
+    translate: -50% 0;
+    object-fit: none;
+  }
+  ::view-transition-old(sgpr-tab) { animation: sgpr-tab-out 220ms ease-out both; }
+  ::view-transition-new(sgpr-tab) { animation: sgpr-tab-in 300ms ease-out 200ms both; }
+}
+
+@keyframes sgpr-page-out {
+  to { opacity: 0; transform: translateY(-34px) scale(.985); }
+}
+@keyframes sgpr-page-in {
+  from { opacity: 0; }
+}
+@keyframes sgpr-tab-out { to { opacity: 0; } }
+@keyframes sgpr-tab-in { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+}
